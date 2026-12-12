@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 
 project_dir = Path(__file__).parent
-text_path = project_dir / "data" / "processed" / "cv-exemple-data-analyst.txt"
+text_path = project_dir / "data" / "processed" / "cv-exemple-data-analyst-clean.txt"
 text = text_path.read_text(encoding="utf-8")
 
 email_match = re.search(r"\b[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}\b", text)
