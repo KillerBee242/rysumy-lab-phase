@@ -1,0 +1,44 @@
+{
+  "nom": "Jean Dupont",
+  "email": "exemple@cvmaker.fr",
+  "telephone": "+33 6 45 85 95 65",
+  "competences": [
+    "Analyse de données",
+    "Visualisation de données",
+    "Analyse statistique",
+    "Programmation",
+    "SQL",
+    "Python",
+    "Pandas",
+    "Scikit-learn",
+    "R",
+    "Tableau",
+    "Matplotlib",
+    "Seaborn",
+    "MySQL",
+    "PostgreSQL",
+    "Excel",
+    "Git"
+  ],
+  "experiences": [
+    {
+      "poste": "Analyste de Données Senior",
+      "entreprise": "DataTech France",
+      "lieu": "Paris",
+      "periode": "2018 - en cours"
+    },
+    {
+      "poste": "Analyste de Données Junior",
+      "entreprise": "InnovData",
+      "lieu": "Lyon",
+      "periode": "2016 - 2018"
+    }
+  ],
+  "formations": [
+    {
+      "diplome": "Master en Science des Données",
+      "etablissement": "Université Paris-Saclay",
+      "annee": "2016"
+    }
+  ]
+}
