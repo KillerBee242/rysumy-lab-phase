@@ -1,0 +1,15 @@
+# Dépendances pour Phase 1 - Data Extraction
+
+# OCR
+pytesseract==0.3.10
+Pillow>=10.3.0
+
+# Conversion PDF vers images
+pdf2image==1.16.3
+
+# Traitement de texte (pour les prochaines étapes)
+nltk==3.8.1
+spacy==3.7.2
+
+# Utilitaires
+python-dateutil==2.8.2
