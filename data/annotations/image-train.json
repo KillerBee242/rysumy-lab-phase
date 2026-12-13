@@ -1,0 +1,35 @@
+{
+  "source": "../processed/image-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "help@enhancv.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Négociation commerciale :",
+      "Commercial | Développement des ventes | Gestion des comptes",
+      "Commercial 01/2019 - 12/2022",
+      "Assistant Commercial Export 03/2015 - 12/2018",
+      "Assistant Commercial 07/2012 - 02/2015"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "DIOR Paris, France",
+      "ORANGE Paris, France",
+      "DANONE Paris, France",
+      "Université Sorbonne Paris Paris, France",
+      "ESCP Business School Paris, France"
+    ],
+    "DATE": [],
+    "DEGREE": [
+      "commandes de 25% en optimisant",
+      "Master en Commerce et Distribution 01/2012 - 01/2015",
+      "Licence Pro Commerce 01/2009 - 01/2012"
+    ],
+    "SKILL": [
+      "marketing"
+    ]
+  }
+}

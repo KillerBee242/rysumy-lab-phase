@@ -1,0 +1,40 @@
+{
+  "text": "CONTACT\n\nFORMATION\n\nCOMPÉTENCES\n\nDISTINCTION\n\nABSA NDIAYE\n\nRESPONSABLE LOGISTIQUE\n\nÀ propos de moi\n\nEXPÉRIENCE PROFESSIONNELLE\n\nRESPONSABLE LOGISTIQUE\nNom de la société | Ville | Date début - Date fin\n\nRESPONSABLE LOGISTIQUE\nNom de la société | Ville | Date début - Date fin\n\nsi vou:\n\nRESPONSABLE LOGISTIQUE\nNom de la société | Ville | Date début - Date fin\n\nRESPONSABLE LOGISTIQUE\nNom de la société | Ville | Date début - Date fin\n\nRESPONSABLE LOGISTIQUE\nNom de la société | Ville | Date début - Date fin\n",
+  "entities": [
+    [
+      46,
+      57,
+      "PERSON"
+    ],
+    [
+      59,
+      81,
+      "JOB_TITLE"
+    ],
+    [
+      128,
+      150,
+      "JOB_TITLE"
+    ],
+    [
+      202,
+      224,
+      "JOB_TITLE"
+    ],
+    [
+      285,
+      307,
+      "JOB_TITLE"
+    ],
+    [
+      359,
+      381,
+      "JOB_TITLE"
+    ],
+    [
+      433,
+      455,
+      "JOB_TITLE"
+    ]
+  ]
+}

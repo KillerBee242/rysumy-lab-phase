@@ -1,0 +1,45 @@
+{
+  "text": "——\n\n(a) simone@hellowork.com GS OBXXXXXXXX\n@ 2 rue de la Mabilais 35000 Rennes\n\nSIMONE HELLOWORK\n\nProfesseur de français\n\nai ans\npermis B\n\nÀ PROPOS Professeur de français passionnée par l'enseignement et la transmission\nde la culture francophone. Expérience de 5 ans dans l'enseignement du\nfrançais langue étrangère.\n\nEXPÉRIENCES PROFESSEUR DE FRANÇAIS - 2018-09 - EN COURS\nENTREPRISE ANONYME - PARIS\n+ Enseignement du français langue étrangère à des étudiants de tous\n\nniveaux\n\n* Conception et mise en place de programmes pédagogiques\ninnovants\n\n° Animation d'ateliers culturels pour la découverte de la culture\nfrancophone\n\nPROFESSEUR DE FRANÇAIS - 2016-09 - 2018-06\n\nENTREPRISE ANONYME - LYON\n\n« Enseignement du français langue étrangère à des étudiants de tous\nniveaux\n\n°_ Préparation aux examens DELF et DALF\n\n*_ Organisation de sorties culturelles pour la découverte de la ville de\nLyon\n\nASSISTANTE DE FRANÇAIS - 2015-09 - 2016-06\nENTREPRISE ANONYME - BERLIN\n\n«Enseignement du français langue étrangère à des élèves de collège\net de lycée\n\n+ Conception de supports pédagogiques pour l'apprentissage du\nfrançais\n\n*_ Organisation d'ateliers de conversation en français\n\nÉTUDES MASTER LINGUISTIQUE ET OBTENU EN 2018-09\nDIPLÔMES DIDACTIQUE DES LANGUES -\nPARIS\n\n. Approfondissement des connaissances en linguistique et en\ndidactique des langues\n\n. Stage d'observation et de pratique en enseignement du français\n\n+ Mémoire de recherche sur l'enseignement de la grammaire française\n\nLICENCE LANGUES ÉTRANGÈRES OBTENU EN 2015-06\nAPPLIQUÉES - GRENOBLE\n\n« Étude des langues anglaise, allemande et espagnole\n\n. Spécialisation en commerce international\n\n. Stage en entreprise à Londres\n\nCOMPÉTENCES CONCEPTION DE ANIMATION ENSEIGNEMENT DU\nPROGRAMMES D'ATELIERS FRANÇAIS LANGUE\nPÉDAGOGIQUES CULTURELS ÉTRANGÈRE\n\nPRÉPARATION AUX CONCEPTION DE\nEXAMENS DELF ET SUPPORTS\n\nDALF PÉDAGOGIQUES\n\nLANGUES ANGLAIS ALLEMAND\n\nCENTRES Voyages Y Cinéma Y Théâtre\n\nD'INTÉRÊT :\nY Lecture Cuisine\n\ncc\n",
+  "entities": [
+    [
+      8,
+      28,
+      "EMAIL"
+    ],
+    [
+      80,
+      96,
+      "PERSON"
+    ],
+    [
+      139,
+      219,
+      "JOB_TITLE"
+    ],
+    [
+      318,
+      373,
+      "JOB_TITLE"
+    ],
+    [
+      626,
+      668,
+      "JOB_TITLE"
+    ],
+    [
+      894,
+      936,
+      "JOB_TITLE"
+    ],
+    [
+      1174,
+      1221,
+      "DEGREE"
+    ],
+    [
+      1482,
+      1526,
+      "DEGREE"
+    ]
+  ]
+}

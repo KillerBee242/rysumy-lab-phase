@@ -1,0 +1,29 @@
+{
+  "source": "../processed/1788337426-french-cv-francais-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Assistante cheffe de projet web 03/2017 - 08/2018"
+    ],
+    "ORGANIZATION": [
+      "Université Paris Dauphine-PSL"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2023 - 2024"
+    ],
+    "DEGREE": [
+      "Professional Scrum Master |",
+      "Master Management de l'innovation numérique 2016 - 2018",
+      "Licence Information et communication 2013 - 2016"
+    ],
+    "SKILL": [
+      "Gestion",
+      "Leadership",
+      "Excel"
+    ]
+  }
+}

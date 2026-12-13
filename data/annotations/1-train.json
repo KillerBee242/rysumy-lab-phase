@@ -1,0 +1,29 @@
+{
+  "source": "../processed/1-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "priscillaselemani@icloud.co"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "commerciale et gestion"
+    ],
+    "ORGANIZATION": [
+      "UNIVERSITE DE KOLWEZI",
+      "INSTITUT UKWELI à SMARAF SARL Mars"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2019 - 2024",
+      "2013 - 2019",
+      "2018"
+    ],
+    "DEGREE": [
+      "« Licence en Gestion Marketing localisation vers le dispatch.",
+      "Diplôme d'Etat en Comptabilité et Communication"
+    ],
+    "SKILL": []
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "source": "../processed/aHR0cHM6Ly9jZG4uZW5oYW5jdi5jb20vcHJlZGVmaW5lZC1leGFtcGxlcy82dktkaFBvTHZEdjhVOGZjZEs4ZVA3QlFMU1VOaElYWmNubTZXT051L2ltYWdlLnBuZw~~-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "CHARLOTTE GIRAUD"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Responsable CRM | Stratégie Digitale | Marketing Automation"
+    ],
+    "ORGANIZATION": [
+      "Université de Lyon"
+    ],
+    "LOCATION": [
+      "Q Lyon, France",
+      "Lille, France"
+    ],
+    "DATE": [
+      "2022",
+      "2021",
+      "2019",
+      "2016",
+      "2015"
+    ],
+    "DEGREE": [
+      "Certification en Marketing Automation"
+    ],
+    "SKILL": [
+      "Gestion",
+      "Leadership"
+    ]
+  }
+}

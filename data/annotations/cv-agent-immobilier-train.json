@@ -1,0 +1,38 @@
+{
+  "source": "../processed/cv-agent-immobilier-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "julienmartin@mail.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Agent immobilier, j'ai plus de 15",
+      "gestion d'équipes commerciales,",
+      "Responsable d'un portefeuille haut de gamme (appartements, maisons de",
+      "commercial, suivi des performances.",
+      "Agent Commercial Immobilier",
+      "Développement et fidélisation d'une base de clients vendeurs et acquéreurs.",
+      "Meilleur vendeur de l'agence en 2010 avec 52 transactions.",
+      "ns commerciale immobilière"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Lyon,\nFrance"
+    ],
+    "DATE": [
+      "2012 - 2018",
+      "2008 - 2012",
+      "2006",
+      "2004"
+    ],
+    "DEGREE": [
+      "Licence Professionnelle Métiers de l'Immobilier"
+    ],
+    "SKILL": [
+      "Management",
+      "réseau"
+    ]
+  }
+}

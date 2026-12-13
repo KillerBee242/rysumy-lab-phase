@@ -1,0 +1,31 @@
+{
+  "source": "../processed/images (1)-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "KYLIE MCCORMICK"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "06035678"
+    ],
+    "JOB_TITLE": [
+      "poste d'assistante marketing et communication Je . . u"
+    ],
+    "ORGANIZATION": [
+      "Google Analytics"
+    ],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [
+      "Jeune diplômée d'un Bachelor en Marketing de",
+      "Bachelor Marketing et Communication",
+      "demandes de contacts entrants sur les sites de clients, amélioration du référencement et de la",
+      "Réalisé 2 études de marché pour le projet de lancement d'un nouveau parfum hamme en Eurape"
+    ],
+    "SKILL": [
+      "gestion",
+      "Photoshop"
+    ]
+  }
+}

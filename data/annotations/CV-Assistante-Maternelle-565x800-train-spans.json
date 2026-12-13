@@ -1,0 +1,55 @@
+{
+  "text": "CONTACT\n\n02 fue Kaoalck\nPoint E, Dakar, Sénégal\n\n+221 76 100 20 30\nabss@emploidakar com\nUnkedin com/absa\n\nÀ PROPOS DE MOI\n\nAssistante maternelle agréée, avec plus de 7\nannées d'expérience, je suis une assistante\nmaternelle fable, doté d'une expertise en\nplanification d'activités, maintien de La\nsécurité et améharation du comportement.\nAptitudes à coordonner des évènements,\ndiriger des heures de traval manuel et\norganiser des sorties pédagogiques pour\noffrir aux enfants de nombreuses possibalités\nd'apprentissage.\n\nFORMATION\n\nCAP Petite Enfance 2014\n\n1FC, Bordeaux, France\n\nABSA NDIAYE\n\nAssistante Maternelle\n\nEXPÉRIENCE PROFESSIONELLE\n\nAssistante Maternelle - 2017 - Actuel\n\nL'Escale de Bambins, Bordeaux\n\n© Travailler avec les parents pour l'éaboration et la mise en œuvre des\nprogrammes de discipline afin d'encourager un comportement posité\n\n+ kientification des signaux d'alerte sur les problèmes émotionnels et de\ndéveloppement chez les enfants.\n\n© Endroits nettoyés, organisées et bien fournis, et assainissement des surfaces et\ndes jouets tous les jours\n\nAssistante Maternelle - 2014 - 2017\n\nNursey Jardin de l'eau de Vive, Bordeaux\n\n+ Voyages avec les familles pour s'occuper des enfants, afin de permettre aux\nparents de partager des moments à deux pendant que les enfants s'amusent\ndans différents environnements.\n\n+ Promotions des aptitudes d'apprentissage du langage grâce à la lecture et aux\nhistoires.\n\n+ Consultation avec les familles pour discuter des activités et des\ncomportements de chaque enfant.\n\n+ Gestion et planification d'activités orientés sur l'apprentissage, l'imagination et\nle jeu pour les entants de la petite et moyenne section\n\nCOMPÉTENCES\n\n© Éducation de la petite enfance, planification des activités\n\n+ Connaissance des besoins des enfants en bas-àge\n\n+ Aide au développement social et affectif, communication avec les parents\n+ Apprentissage par le jeu, enseignement individuel et de groupe\n\n+ Réorientation du comportement, planification des repas\n\n+ Gestion de classe, respect des normes d'hygiène et de sécurité\n\n+ Écoute, dialogue, patience, disponibilité, politesse\n",
+  "entities": [
+    [
+      33,
+      47,
+      "LOCATION"
+    ],
+    [
+      106,
+      121,
+      "PERSON"
+    ],
+    [
+      123,
+      167,
+      "JOB_TITLE"
+    ],
+    [
+      168,
+      211,
+      "JOB_TITLE"
+    ],
+    [
+      560,
+      576,
+      "LOCATION"
+    ],
+    [
+      641,
+      678,
+      "JOB_TITLE"
+    ],
+    [
+      1067,
+      1102,
+      "JOB_TITLE"
+    ],
+    [
+      1525,
+      1532,
+      "SKILL"
+    ],
+    [
+      1837,
+      1850,
+      "SKILL"
+    ],
+    [
+      1994,
+      2001,
+      "SKILL"
+    ]
+  ]
+}

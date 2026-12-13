@@ -1,0 +1,35 @@
+{
+  "text": "LAURE CHEVALIER\n\nContact Profil\n\n0606365643 & Vendeuse dans le domaine des cosmétiques et du prêt-à-porter féminin\navec plus de cing ans d'expérience dans la gestion d'un magasin, de la\nIchevalier@email. fr mise on rayon à l'encaissement, et de la gestion des stocks. Je suis dotée\nA le [ {E M Ÿ À\n132 rue de Saint-Genès, Q d'excellentes aptitudes relationnelles et d'un bon esprit commercial que\n32000 Bordeaux je souhaiterais mettre à profit en rejoignant votre équipe au posté\n\nd'hôtesse de vente.\n\nCompétences\n\nExcellentes aptitudes relationnelles Écoute active des besoins du client Logiciel d'encaissement (FastMag)\n00000000 .0000000.e .000000..e\nConnaissance de l'univers de la Argumentaire de vente Gestian des stocks\n\nmode et de la beauté 0000000 000.00\n\n00.00.00\n\nExpérience Professionnelle\n\nCONSEILLÈRE DE VENTE EN COSMÉTIQUE juillet 20XX — présent\nSEPHORA — Bordeaux\n\n+ Accueil de la clientèle, identification des besoins et recommandations personnalisées pour environ 150\nclients par jour\n\n* Gestion des livraisons et de l'inventaire des stocks pour plus de 800 produits\n\n+ Participation active à l'atteinte des objectifs de vente pendant sept mois consécutifs [présentation des\noffres à la clientèle, participation au lancement es nouvelles collections, fidélisation de la clientèle}\n\nVENDEUSE EN PRÊT-À-PORTER mai 20XX — juin 20XX\nHB&M — Bordeaux\n+ Réassortiment des rayons, contrôle de la propreté des espaces de vente et contrôle des prix\n\n+ Promotion des produits, encaissement et fidélisation des clients, avec l'inscription de plus de 500 clients au\nprogramme de fidélité\n\n+ Ouverture et fermeture du magasin\n\nFormation\n\nIFAG — BORDEAUX\n20XX - 20XX | BTS Management des Unités Commerciales (MUC)\n",
+  "entities": [
+    [
+      0,
+      15,
+      "PERSON"
+    ],
+    [
+      33,
+      43,
+      "PHONE"
+    ],
+    [
+      158,
+      165,
+      "SKILL"
+    ],
+    [
+      248,
+      255,
+      "SKILL"
+    ],
+    [
+      1299,
+      1345,
+      "JOB_TITLE"
+    ],
+    [
+      1657,
+      1715,
+      "JOB_TITLE"
+    ]
+  ]
+}

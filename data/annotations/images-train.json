@@ -1,0 +1,24 @@
+{
+  "source": "../processed/images-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "LAURE CHEVALIER"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "0606365643"
+    ],
+    "JOB_TITLE": [
+      "VENDEUSE EN PRÊT-À-PORTER mai 20XX — juin 20XX",
+      "20XX - 20XX | BTS Management des Unités Commerciales (MUC)"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": [
+      "gestion"
+    ]
+  }
+}

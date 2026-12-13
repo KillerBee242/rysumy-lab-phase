@@ -1,0 +1,35 @@
+{
+  "text": "PROFIL\n\nTraductrice anglais-français\npolyvalente forte de quatre ans\nd'expérience en agence et en\nindépendante, capable de\ns'adapter au style et au niveau de\nlangage de tous types de textes.\nExcellentes compétences en\nrecherche terminologique et en\nsous-titrage. Connaissance\napprofondie de la plupart des\nlogiciels de TAO.\n\nCOMPÉTENCES\n\n- Traduction économique et\ntechnique\n\n+ Relecture et révision de\ndocuments\n\n+ Expression écrite et orale\n\n+ Méthodologie de recherche\nterminologique\n\n+ Flexibilité horaire\n\n+ Conception de glossaires\n\nLOGICIELS MAÎTRISÉS\n\n+ Trados Studio\n\n+ Memsource\n\n+ MemoQ\n\n+ Xbench\n\n+ Subtitle Workshop\n\nJulie\nLefebvre\n\nTRADUCTRICE AN-FR\n\nVW 233612345678\nA julie lefebvre@exemple.fr\n\n@ 70 avenue de la Libération, 33000 Bordeaux\n\nEXPÉRIENCE\n\n12/2022 - 01/2024\nTraductrice\nTexTo | Montréal | CDI\n\n+ Traduction de documents portant sur divers domaines (financier,\nmédical, sportif, artistique)\n\n+ Adaptation des termes techniques et spécifiques selon les usages.\n\n+ Conduite de recherches terminologiques pour la cohérence et\nl'exactitude du vocabulaire utilisé en traduction.\n\n+ Mise à jour de mémoires de traduction.\n\n+ Transposition de textes destinés à un public malentendant ou mal\nvoyant.\n\n07/2020 - 11/2022\nTraductrice\nIndépendante | Gatineau\n\n+ Traduction de travaux professionnels : mémoire d'étude, thèse,\nprésentation, rapport de stage.\n\n+ Traduction des dialogues et des informations filmiques pour le sous-\ntitrage de séries et de films.\n\n+ Contrôle qualité d'ouvrages littéraires avant édition.\n\n+ Relecture de documents déjà traduits, avec apport de corrections.\n\n+ Prise en compte des nuances culturelles et linguistiques pour une\ntransmission efficace des messages.\n\nFORMATION\n\n09/2018 - 06/2020\nUniversité de Montréal | Montréal\nMaîtrise (équivalent d'un Master 2): Traduction\n\n09/2015 - 06/2018\nUniversité du Québec à Trois-Rivières | Trois-Rivières\nBaccalauréat (équivalent d'une licence): Traduction\n\nLANGUES\n\nFrançais Anglais\n\nLangue matemele Langue maternelle\nEspagnol\n\nes\nCourant\n",
+  "entities": [
+    [
+      8,
+      36,
+      "JOB_TITLE"
+    ],
+    [
+      646,
+      663,
+      "JOB_TITLE"
+    ],
+    [
+      689,
+      708,
+      "EMAIL"
+    ],
+    [
+      1737,
+      1759,
+      "ORGANIZATION"
+    ],
+    [
+      1771,
+      1818,
+      "DEGREE"
+    ],
+    [
+      1838,
+      1875,
+      "ORGANIZATION"
+    ]
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "text": "CHLOË LEROY\n\nCOMPTABLE\n\nPROFIL PROFESSIONNEL\n\nCOORDONNÉES\n\n© 12 rue de La République, 31404,\n\nToulouse\nRL 0612345678\n\nÀ chloeleroy@exemplefr\n\nCOMPÉTENCES\n\n+ Établissement de budgets\n\n+ Rapports de trésorerie\n\n+ QuickBooks\n\n+ Déclaration de TVA\n\n+ Saisie d'écritures comptables\n+ Facturation clients\n\n+ Administration de la paie\n\n+ Clôture mensuelle et annuelle\n\nLANGUES\nAnglais\nAvancé (C1)\n\nCENTRES D'INTÉRÊT\n\n+ Pratique du tennis\n\n+ Bénévolat dans une association\ncaritative qui vient en aide aux\npersonnes handicapées\n\nAnalyste comptable hautement qualifiée ayant 5 ans d'expérience en ce\nqui concerne le suivi des portefeuilles et La mise en œuvre de techniques\nd'analyse des tendances financières. Également spécialisé dans La\npréparation de rapports prévisionnels, La fourniture de conseils en matière\nd'investissements et l'analyse du rendement des actions et des\nobligations.\n\nPARCOURS PROFESSIONNEL\n\nComptable, 01/2022 - Actuel\n\nGestafi - Toulouse\n\n+ Contribution à l'analyse des rapports mensuels pour permettre La\nvalidation des rapports internes et pour rapprocher Les données\nconcernant les opérations d'exploitation et celles du grand Livre.\n\n+ Recherche et résolution des écarts entre les documents électroniques et\nles documents physiques afin d'assurer l'intégrité des dossiers.\n\nComptable, 09/2017 - 12/2021\n\nAirbus - Toulouse\n\n+ Établissement des déclarations fiscales en suivant Les procédures et en\nrespectant Les délais.\n\n+ Gestion de La comptabilité fournisseurs : saisie et rapprochement des\nfactures, pointage des comptes, relances téléphoniques.\n\n+ Examen régulier des structures et des procédures comptables afin de\ndéceler Les points à améliorer.\n\nAssistante comptable, 10/2014 - 08/2017\n\nFRAM - Toulouse\n\n+ Gestion d'un portefeuille clients (50 comptes), traïtement des bilans et\ndes clôtures, apport de conseils techniques en comptabilité et en\n\n+ Tâches de comptabilité diverses : saisie comptable, gestion des\nrapprochements bancaires, traitement des déclarations fiscales, révision\ndes écritures, préparation des bilans.\n\nFORMATION\n\nDiplôme de Comptabilité et Gestion, 06/2014\nESG - Toulouse\n",
+  "entities": [
+    [
+      0,
+      11,
+      "PERSON"
+    ],
+    [
+      106,
+      116,
+      "PHONE"
+    ],
+    [
+      247,
+      276,
+      "JOB_TITLE"
+    ],
+    [
+      521,
+      590,
+      "JOB_TITLE"
+    ],
+    [
+      908,
+      935,
+      "JOB_TITLE"
+    ],
+    [
+      1296,
+      1324,
+      "JOB_TITLE"
+    ],
+    [
+      1574,
+      1641,
+      "JOB_TITLE"
+    ],
+    [
+      1675,
+      1714,
+      "JOB_TITLE"
+    ],
+    [
+      1877,
+      1940,
+      "JOB_TITLE"
+    ],
+    [
+      2065,
+      2108,
+      "DEGREE"
+    ]
+  ]
+}

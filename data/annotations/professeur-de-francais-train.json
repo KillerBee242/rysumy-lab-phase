@@ -1,0 +1,27 @@
+{
+  "source": "../processed/professeur-de-francais-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "SIMONE HELLOWORK"
+    ],
+    "EMAIL": [
+      "simone@hellowork.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "À PROPOS Professeur de français passionnée par l'enseignement et la transmission",
+      "EXPÉRIENCES PROFESSEUR DE FRANÇAIS - 2018-09 - EN COURS",
+      "PROFESSEUR DE FRANÇAIS - 2016-09 - 2018-06",
+      "ASSISTANTE DE FRANÇAIS - 2015-09 - 2016-06"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [
+      "ÉTUDES MASTER LINGUISTIQUE ET OBTENU EN 2018-09",
+      "LICENCE LANGUES ÉTRANGÈRES OBTENU EN 2015-06"
+    ],
+    "SKILL": []
+  }
+}

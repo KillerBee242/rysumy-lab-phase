@@ -1,0 +1,36 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 121333-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "SYNTHÈSE PROFESSIONNELLE"
+    ],
+    "EMAIL": [
+      "n_prenom@mail.com"
+    ],
+    "PHONE": [
+      "06 55 55 55 55"
+    ],
+    "JOB_TITLE": [
+      "= = - COMMERCIALE",
+      "Directeur Commercial International =",
+      "e de responsables des ventes RENTABILITÉ ET",
+      "Directeur De La Restauration ORIENTATION VERS"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2014",
+      "2012"
+    ],
+    "DEGREE": [
+      "Master en Management des Entreprises"
+    ],
+    "SKILL": [
+      "GESTION",
+      "LEADERSHIP",
+      "COMMUNICATION",
+      "marketing"
+    ]
+  }
+}

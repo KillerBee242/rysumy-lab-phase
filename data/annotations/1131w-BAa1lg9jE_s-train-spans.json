@@ -1,0 +1,45 @@
+{
+  "text": "COORDONNÉES\n\n| € 123-456-7890\nÈS hello@reallygreatsite.com\n\nÂ 123 Anywhere St, Any City\n\nLANGUES\n\nAnglais ——\n\nAllemand enr\n\nCOMPÉTENCES\n\nGestion du temps\nCapacités d'organisation\nCommunication\nLeadership\n\nLogiciels de gestion de\nprojet\n\nGestion financière\n\nCENTRES D'INTÉRET\n\n(Oy\n\nSACHA\nDUBOIS\n\nCHARGÉE DE PROJET\n\nFORMATION\nMaster en Management 2016 - 2018\nReally Great School - Any City\nLicence en Gestion Administrative 2013 - 2016\n\nReally Great School - Any City\n\nEXPÉRIENCE PROFESSIONNELLE\n\nChargée de Projet Depuis janvier\nReally Great Company - Any City 2\n\n+ Elaboration du plan de projet et gestion des\ncalendriers\n\n+ Gestion des ressources et du budget\n\n+ Gestion des risques (identification des risques,\nréaction aux imprévus)\n\nSeptembre 2018-\nJanvier 2020\n\nAssistante Chargée de Projet\nReally Great Company - Any City\n\n+ Rédaction des rapports de progression\n\n+ Participation aux réunions de suivi de projet\n\n+ Suivi de l'avancement des projets en\ncollaboration avec Les équipes concernées\n\nStagiaire Chargée de Projet Février 2018-\nReally Great Company - Any City Juin 2018\n\n- Aide pour définir Les objectifs et Les périmètres\ndu projet\n\n° Participation à l'élaboration des plans de projet\n(échéanciers, jalons et livrables)\n",
+  "entities": [
+    [
+      33,
+      58,
+      "EMAIL"
+    ],
+    [
+      179,
+      192,
+      "SKILL"
+    ],
+    [
+      193,
+      203,
+      "SKILL"
+    ],
+    [
+      324,
+      356,
+      "DEGREE"
+    ],
+    [
+      388,
+      433,
+      "DEGREE"
+    ],
+    [
+      495,
+      527,
+      "JOB_TITLE"
+    ],
+    [
+      761,
+      765,
+      "DATE"
+    ],
+    [
+      767,
+      795,
+      "JOB_TITLE"
+    ]
+  ]
+}

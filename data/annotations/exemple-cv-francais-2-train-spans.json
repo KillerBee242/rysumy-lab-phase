@@ -1,0 +1,50 @@
+{
+  "text": "Chloé\n\nResponsable\nRessources Humaines\n\nCONTACT\n\nVU 0612345678\n\njeanne.dubois@email.com\n\n123 Rue des\nParis, France\n\nmples, 75001,\n= 35ans\n\nLANGUES\n\nFrançais | Langue maternelle\nEspagnol | Compétence\nprofessionnelle\n\nAllemand | Intermédiaire\nAnglais | Courant | TOEIC : 910\n\nPROFIL\n\nProfessionnel des Ressources\nHumaines avec plus de 10 ans\nd'expérience dans la gestion du\npersonnel, le recrutement et le\ndéveloppement des talents. Doté\nd'une excellente compréhension\ndes pratiques RH en France e\nertise approfondie en\nconflits et en\nformation, je suis déterminé à\noptimiser les processus RH pour\naméliorer l'effica\norganisationnelle\n\nEXPÉRIENCES PROFESSIONNELLES\n\nJanv. 2024 - En cours Responsable Ressources Humaines\n\n+ Développement et mise en œuvre de stratégies de\nrecrutement, réduisant le temps de recrutement de\n20%.\n\n+ Gestion de la formation et du développement des\nemployés, augmentant la satisfaction des employés de\n15%.\n\n+ Conduite de négociations syndicales et gestion des\nrelations sociales, résolvant les conflits de manière\nefficace.\n\nMars. 2023 - Janv.2024 Gestionnaire de Paie et Administration du Personnel\n\n+ Supervision de la paie pour plus de 1000 employés,\ngarantissant la conformité aux réglementations.\n\n+ _ Élaboration et mise en place de processus\nd'onboarding, améliorant l'intégration des nouveaux\nemployés.\n\n+ Gestion des dossiers du personnel et suivi des absences,\nréduisant l'absentéisme de 10%.\n\nSept. 2021 - Mars. 2023 Chargé de Recrutement\n\n+ Conduite de campagnes de recrutement, réussissant à\npourvoir 95% des postes dans les délais impartis.\n\n-+ Création de partenariats avec des universités et des\nécoles de commerce, augmentant le vivier de talents de\n25%.\n\n+ Mise en place de tableaux de bord RH pour suivre les\nindicateurs de performance du recrutement.\n\nFORMATION\nMaster en Management des Ressources Humaines |\n\n+ Cours clés : Gestion stratégique des ressources humaines, Psychologie du travail,\nDroit social, Politiques de rémunération.\n\n+ Projet de fin d'études : Analyse des pratiques de recrutement dans les grandes\nentreprises françaises.\n\nLicence en Psychologie |\n\n+ Cours clés : Psychologie sociale, Psychologie du développement,\nPsychopathologie, Méthodologie de la recherche.\n\n+ _ Projet de recherche : L'impact de la motivation au travail sur la performance des\nemployés.\n\nCOMPÉTENCES\nRecrutement Gestion de la Paie Gestion des Conflits\n=—_—_—_—_—_———— L——_—_ >\n\nGestion Administrative\ne————\n\nCommunication\nCE)\n\nStratégie RH\n\nRéalisé sur CVcrear [CV\n",
+  "entities": [
+    [
+      52,
+      62,
+      "PHONE"
+    ],
+    [
+      64,
+      87,
+      "EMAIL"
+    ],
+    [
+      101,
+      114,
+      "LOCATION"
+    ],
+    [
+      664,
+      717,
+      "JOB_TITLE"
+    ],
+    [
+      1052,
+      1126,
+      "JOB_TITLE"
+    ],
+    [
+      1431,
+      1476,
+      "JOB_TITLE"
+    ],
+    [
+      1809,
+      1855,
+      "DEGREE"
+    ],
+    [
+      2090,
+      2114,
+      "DEGREE"
+    ],
+    [
+      2448,
+      2461,
+      "SKILL"
+    ]
+  ]
+}

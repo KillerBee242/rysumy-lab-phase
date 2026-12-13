@@ -1,0 +1,27 @@
+{
+  "source": "../processed/modele-cv-rome-blanc-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Léa Rousseau"
+    ],
+    "EMAIL": [
+      "lea.rousseau@email.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [
+      "2024"
+    ],
+    "DEGREE": [
+      "Sep. 2023 - Actuellement Licence en Économie et Gestion"
+    ],
+    "SKILL": [
+      "communication"
+    ]
+  }
+}

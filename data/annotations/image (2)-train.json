@@ -1,0 +1,62 @@
+{
+  "source": "../processed/image (2)-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "LUC MOREAU"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "+33 6987654 32"
+    ],
+    "JOB_TITLE": [
+      "Directeur Général",
+      "Directeur de Laboratoire",
+      "Directeur Adjoint de Laboratoire",
+      "Pharmacien Biologiste"
+    ],
+    "ORGANIZATION": [
+      "BioMérieux",
+      "Eurofins Scientific",
+      "Laboratoire Cerba",
+      "Université de Paris",
+      "Université de Toulouse",
+      "INSEAD",
+      "ESSEC"
+    ],
+    "LOCATION": [
+      "Toulouse, France",
+      "Lyon, France",
+      "Paris, France",
+      "Cergy, France"
+    ],
+    "DATE": [
+      "2017 - 2023",
+      "2013 - 2017",
+      "2009 - 2013",
+      "2006 - 2009",
+      "2000 - 2006",
+      "2016",
+      "2015",
+      "2018"
+    ],
+    "DEGREE": [
+      "DES de Biologie Médicale",
+      "Doctorat en Pharmacie"
+    ],
+    "SKILL": [
+      "Gestion des équipes",
+      "Orientation Qualité",
+      "Gestion Financière",
+      "Gestion d'équipe",
+      "Gestion financière",
+      "Interprétation d'analyses médicales",
+      "Microsoft Office",
+      "SAP",
+      "Gestion de projets",
+      "Réglementation de la santé",
+      "Management de la qualité",
+      "Leadership"
+    ]
+  }
+}

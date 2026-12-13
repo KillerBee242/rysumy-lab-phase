@@ -1,0 +1,31 @@
+{
+  "source": "../processed/1131w-bkDm_mr07uA-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "hello@reallygreatsite.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "conception résidentielle et commerciale, axée sur la"
+    ],
+    "ORGANIZATION": [
+      "École Amédé Autran"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2021",
+      "2023",
+      "2019"
+    ],
+    "DEGREE": [
+      "Master en Architecture d'intérieur",
+      "Bachelor en Architecture d'intérieur"
+    ],
+    "SKILL": [
+      "Gestion",
+      "communication"
+    ]
+  }
+}

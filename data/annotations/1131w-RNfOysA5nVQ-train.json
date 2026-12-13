@@ -1,0 +1,30 @@
+{
+  "source": "../processed/1131w-RNfOysA5nVQ-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Thomas Garcia"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "12/12/2025 CHARGÉ DE COMMUNICATION & MARKETING",
+      "12/12/2025 ASSISTANT MARKETING SERVICE SUPPORT",
+      "V 123-456-7890 12/12/2024 CHARGÉ DE COMMUNICATION",
+      "mn Permis Tempo + Réalisation plaquette commerciale, logo, affiches …"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2019",
+      "2017"
+    ],
+    "DEGREE": [
+      "2022 - Master spécialisé en technique - École Amédé Autran",
+      "2020 - Licence commerce vente - École Amédé Autran"
+    ],
+    "SKILL": [
+      "gestion"
+    ]
+  }
+}

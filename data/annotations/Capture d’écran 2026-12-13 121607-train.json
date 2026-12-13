@@ -1,0 +1,25 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 121607-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "rvautrin@example.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "oct. 2016 - ce jour Développeur Web",
+      "0223845102 sept. 2012 - sept. 2016 Développeur Web",
+      "Javascript, Python, PHP sept. 2010 - sept. 2012 Développeur Web"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": [
+      "Gestion",
+      "SQL",
+      "Informatique"
+    ]
+  }
+}

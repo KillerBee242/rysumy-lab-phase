@@ -1,0 +1,21 @@
+{
+  "source": "../processed/exemple-cv-etudiant-gratuit-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "Alaine.sorel@mail.fr"
+    ],
+    "PHONE": [
+      "00 00 00 00"
+    ],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": []
+  }
+}
