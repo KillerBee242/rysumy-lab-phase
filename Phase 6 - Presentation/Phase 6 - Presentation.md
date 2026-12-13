@@ -1,4 +1,4 @@
-# Support de soutenance — Prototype d’analyse de CV
+# Support final — Prototype d’analyse de CV
 
 ## Fil conducteur (5 minutes)
 
