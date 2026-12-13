@@ -1,0 +1,20 @@
+{
+  "text": "& CONTACT\n\n<S +33 6 00 00 00 00\n\nGX Alaine.sorel@mail.fr\n\n9 Paris, France\n\no COMPÉTENCES\n\nMaîtrise du Pack Office (Word,\nPowerPoint)\n\nTravail en équipe\nOrganisation et rigueur\nCapacité d'adaptation\n\nSens des responsabilités\n\në LANGUES\n\nFrançais : langue maternelle\nAngla iveau B1\n\nEspagnol : niveau A2\n\n2 LOISIRS\ne k\n\nPhotographie Lecture Randonnée\n\nALAINE SOREL\n\nÀ la recherche d'opportunités pour apprendre,\ndévelopper mes compétences et contribuer\npositivement au sein d’une équipe.\n\nè\n\nPROFIL\n\nÉlève de première au lycée, sérieuse et motivée, je\nsouhaite acquérir de nouvelles expériences et\nmettre mes compétences au service d’un projet\nenrichissant. Je suis disponible pour un stage ou\nune mission ponctuelle.\n\nFORMATION\n\nLycée Jean Moulin -Lyon\nClasse de Première Générale\n\nCollège Bellecombe - Lyon\nBrevet des collèges - Mention Bien\n\nEXPERIENCES\n\nStage d'observation - Librairie Decitre, Lyon\nDécouverte du métier de libraire, accueil des clients, mise\nenrayon, organisation.\n\nBénévolat - Banque Alimentaire, Lyon\nTriet collecte de denrées alimentaires, aide à la\npréparation des distributions.\n\nProjet scolaire - Journal du lycée\nRédaction d'articles et interviews pour le journal\ndu lycée en équipe.\n\n.…\n.….\nCR]\n",
+  "entities": [
+    [
+      20,
+      31,
+      "PHONE"
+    ],
+    [
+      36,
+      56,
+      "EMAIL"
+    ],
+    [
+      60,
+      73,
+      "LOCATION"
+    ]
+  ]
+}

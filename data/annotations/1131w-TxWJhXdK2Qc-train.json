@@ -1,0 +1,30 @@
+{
+  "source": "../processed/1131w-TxWJhXdK2Qc-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "HANNAH MORALES"
+    ],
+    "EMAIL": [
+      "hello@reallygreatsite.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2021",
+      "2020",
+      "2023"
+    ],
+    "DEGREE": [
+      "2024 - Master spécialisé en technique - École 1",
+      "2022 - Licence stratégie et publicité - École 1"
+    ],
+    "SKILL": [
+      "Gestion",
+      "communication",
+      "MARKETING"
+    ]
+  }
+}

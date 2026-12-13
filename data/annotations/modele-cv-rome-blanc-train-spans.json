@@ -1,0 +1,55 @@
+{
+  "text": "Léa Rousseau\nJob Étudiant\n\nlea.rousseau@email.com\n\n+33 6 12 34 56 78\n\n123 Rue de l'Étudiante, 75000, Paris, France\n21 ans | Française\n\nPermis B\n\nPROFIL PROFESSIONNEL\n\nÉtudiante en Licence d'Économie et Gestion à l'Université Paris 1 Panthéon-Sorbonne, motivée et dynamique, recherchant un emploi\nà temps partiel pour financer ses études et acquérir une expérience professionnelle enrichissante. Dotée de solides compétences en\ncommunication, en service à la clientèle et en organisation, Capable de s'adapter rapidement à de nouveaux environnements de\ntravail et de travailler efficacement en équipe.\n\nEXPÉRIENCE PROFESSIONELLE\n\nSep. 2024 - Actuellement Employé polyvalent - Carrefour\nToulouse + Accueillir et conseiller les clients\n+ Gérer la caisse et les transactions\n+ Réassorür les rayons et assurer la propreté du magasin\n+ Participation à l'organisation d'événements culturels et éducatifs.\n\nJui. 2024 - Aoû. 2024 Serveuse - Café de la Gare\n\nPañs + Accueil des clients, prise des commandes et service des plats et boissons.\n+ Gestion de la caisse et des paiements.\n+ Maintien de la propreté et de l'organisation de la salle et de la terrasse.\n+ Contribution à la satisfaction des chents par un service attentif et courtois.\n\nOct. 2023 - Mai. 2024 Assistante Bibliothécaire (Stage) - Bibliothèque Municipale\nParis + Classement et archivage des livres et documents.\n+ Aide aux usagers pour la recherche d'ouvrages et l'utilisation des équipements\ninformatiques.\n\n+ _ Soutien administratif pour diverses tâches de gestion de la bibliothèque.\n\nFORMATION\nSep. 2023 - Actuellement Licence en Économie et Gestion\nParis Université Paris 1 Panthéon-Sorbonne\n2024 Baccalauréat Scientifique\nParis Lycée Général et Technologique\nMention Bien\nCOMPÉTENCES\nTravail en équipe 9680606 Gestion de projets @@@8@8@  Penséecrique 968606\nMicrosolt Office @@66e Communication @@666€ Service cliente @@66\nLANGUES\nFrançais | Langue maternelle Allemand | Intermédiaire Anglais | Courant\n\nCENTRES D'INTÉRÊT\n\n- Sport : Membre de l'équipe universitaire de volleyball, pratique régulière de la natation.\n- Bénévolat : Participation à des actions bénévoles pour une association de protection de l'environnement.\n- Voyages : Intérêt pour la découverte de nouvelles cultures et langues.\n",
+  "entities": [
+    [
+      0,
+      12,
+      "PERSON"
+    ],
+    [
+      27,
+      49,
+      "EMAIL"
+    ],
+    [
+      101,
+      114,
+      "LOCATION"
+    ],
+    [
+      427,
+      440,
+      "SKILL"
+    ],
+    [
+      634,
+      638,
+      "DATE"
+    ],
+    [
+      904,
+      908,
+      "DATE"
+    ],
+    [
+      916,
+      920,
+      "DATE"
+    ],
+    [
+      1249,
+      1253,
+      "DATE"
+    ],
+    [
+      1557,
+      1612,
+      "DEGREE"
+    ],
+    [
+      1656,
+      1660,
+      "DATE"
+    ]
+  ]
+}

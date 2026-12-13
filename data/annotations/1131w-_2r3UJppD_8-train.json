@@ -1,0 +1,29 @@
+{
+  "source": "../processed/1131w-_2r3UJppD_8-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "helo@reallygreatsite.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Chargée de Projet Depuis Fe",
+      "Assistante Chargée de Projet",
+      "Stagiaire Chargée de Projet FRRIEE ss"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2020"
+    ],
+    "DEGREE": [
+      "Master en Management 2016 - 2018",
+      "Licence en Gestion Administrative 2013 - 2016"
+    ],
+    "SKILL": [
+      "Leadership",
+      "Communication"
+    ]
+  }
+}

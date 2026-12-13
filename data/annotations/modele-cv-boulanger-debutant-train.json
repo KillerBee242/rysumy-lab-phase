@@ -1,0 +1,20 @@
+{
+  "source": "../processed/modele-cv-boulanger-debutant-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [],
+    "PHONE": [
+      "0666666666"
+    ],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2026",
+      "2024"
+    ],
+    "DEGREE": [],
+    "SKILL": []
+  }
+}

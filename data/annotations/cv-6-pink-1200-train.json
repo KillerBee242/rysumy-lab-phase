@@ -1,0 +1,34 @@
+{
+  "source": "../processed/cv-6-pink-1200-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [],
+    "PHONE": [
+      "06 12 34 56 78"
+    ],
+    "JOB_TITLE": [
+      "Assistante administrative organisée et polyvalente, avec plus de 4 ans",
+      "Assistante administrative - Groupe Nova (Paris)",
+      "Assistante de direction - Solutions Pro (Paris)",
+      "Chargée d'accueil - Centre d'affaires (Paris)"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "1995",
+      "2022",
+      "2020",
+      "2019",
+      "2018",
+      "2015"
+    ],
+    "DEGREE": [
+      "Certification bureautique (Pack Office)"
+    ],
+    "SKILL": [
+      "Gestion",
+      "Communication"
+    ]
+  }
+}

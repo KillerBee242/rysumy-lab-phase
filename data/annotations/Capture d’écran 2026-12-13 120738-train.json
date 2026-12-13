@@ -1,0 +1,21 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 120738-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Webdesigrer Intégrateur"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "06 55 55 55 55"
+    ],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": [
+      "Photoshop"
+    ]
+  }
+}

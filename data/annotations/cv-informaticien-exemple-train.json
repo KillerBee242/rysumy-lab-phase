@@ -1,0 +1,31 @@
+{
+  "source": "../processed/cv-informaticien-exemple-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "loic.collet@mail.com"
+    ],
+    "PHONE": [
+      "+336 6666 66 66"
+    ],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [
+      "Microsoft Office"
+    ],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [
+      "2023",
+      "2021",
+      "2018"
+    ],
+    "DEGREE": [
+      "Master mention informatique |"
+    ],
+    "SKILL": [
+      "gestion"
+    ]
+  }
+}

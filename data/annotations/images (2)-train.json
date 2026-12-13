@@ -1,0 +1,29 @@
+{
+  "source": "../processed/images (2)-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "CONTACT L"
+    ],
+    "EMAIL": [
+      "nowak@gmail.com"
+    ],
+    "PHONE": [
+      "061234 5678"
+    ],
+    "JOB_TITLE": [
+      "Chargée de communication",
+      "Assistante Chef de Projet Événementiel",
+      "= iii Assistante de Projet Événementiel (Stage)"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [
+      "20xx Bachelor en Communication, EFAP Paris"
+    ],
+    "SKILL": [
+      "Gestion"
+    ]
+  }
+}

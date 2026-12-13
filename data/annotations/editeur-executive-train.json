@@ -1,0 +1,44 @@
+{
+  "source": "../processed/editeur-executive-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "JEAN DUPONT"
+    ],
+    "EMAIL": [
+      "jean.dupont@email.com"
+    ],
+    "PHONE": [
+      "06 23 45 67 89"
+    ],
+    "JOB_TITLE": [
+      "CHARGÉ DE COMMUNICATION - 10 ANS D'EXPÉRIENCE",
+      "Chargé de communication expérimenté avec 10 ans",
+      "Responsable communication",
+      "Responsable de la stratégie de communication interne et",
+      "Assistant communication"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [
+      "2019",
+      "2016",
+      "2018",
+      "2013",
+      "2015",
+      "2011",
+      "2008"
+    ],
+    "DEGREE": [
+      "Master en communication des",
+      "Licence en communication"
+    ],
+    "SKILL": [
+      "Gestion",
+      "Management",
+      "marketing"
+    ]
+  }
+}

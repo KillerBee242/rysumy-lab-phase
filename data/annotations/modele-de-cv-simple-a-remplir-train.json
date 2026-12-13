@@ -1,0 +1,34 @@
+{
+  "source": "../processed/modele-de-cv-simple-a-remplir-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Patrick Lavoie"
+    ],
+    "EMAIL": [
+      "PatrickLavoie@gmail.com"
+    ],
+    "PHONE": [
+      "0310554540"
+    ],
+    "JOB_TITLE": [
+      "Octob 2019 - présent Comptable",
+      "Janv 2017 — septe 2019 Comptable junior",
+      "Assister l'équipe comptable dans la préparation des états financiers et la"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Paris, France",
+      "Marseille, France"
+    ],
+    "DATE": [
+      "2016"
+    ],
+    "DEGREE": [
+      "Septe 2014 - juin 2017 Licence en Comptabilité et Finance, Université de Bordeaux, France"
+    ],
+    "SKILL": [
+      "gestion"
+    ]
+  }
+}

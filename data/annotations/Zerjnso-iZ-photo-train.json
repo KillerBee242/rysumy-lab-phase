@@ -1,0 +1,19 @@
+{
+  "source": "../processed/Zerjnso-iZ-photo-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "JACQUES CLOUSEAU"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [
+      "Diplôme de l'école de police, École Nationale de Police, Paris"
+    ],
+    "SKILL": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source": "../processed/Capture d'écran 2026-12-13 120520-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "n_prenom@mail.com"
+    ],
+    "PHONE": [
+      "0655555555"
+    ],
+    "JOB_TITLE": [
+      "VENDEUSE, STAGE Mai 2021 - Juin 2021"
+    ],
+    "ORGANIZATION": [
+      "Université d'Aix-Marseille"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2023",
+      "2020"
+    ],
+    "DEGREE": [],
+    "SKILL": [
+      "Gestion",
+      "marketing",
+      "comptabilité",
+      "informatique"
+    ]
+  }
+}

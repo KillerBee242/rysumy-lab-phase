@@ -1,0 +1,28 @@
+{
+  "source": "../processed/CV-Assistante-Maternelle-565x800-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "À PROPOS DE MOI"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Assistante maternelle agréée, avec plus de 7",
+      "années d'expérience, je suis une assistante",
+      "Assistante Maternelle - 2017 - Actuel",
+      "Assistante Maternelle - 2014 - 2017"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Dakar, Sénégal",
+      "Bordeaux, France"
+    ],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": [
+      "Gestion",
+      "communication"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "source": "../processed/modele-de-cv-simple-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Elsa Manet"
+    ],
+    "EMAIL": [
+      "Manet@gmail.com"
+    ],
+    "PHONE": [
+      "+33688888888"
+    ],
+    "JOB_TITLE": [
+      "Maîtrise de l'argumentation commerciale en nature (membre du club des"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2018",
+      "2019",
+      "2015",
+      "2017",
+      "2016",
+      "2013"
+    ],
+    "DEGREE": [],
+    "SKILL": []
+  }
+}

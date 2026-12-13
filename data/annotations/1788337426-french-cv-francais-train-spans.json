@@ -1,0 +1,50 @@
+{
+  "text": "camille.lauren\n\nMobilité : Île-de-France & télétravail\n\nCOMPÉTENCES\n\nGestion de projet\nMéthodes agiles\nPilotage\nbudgétaire\nConduite du .c..e\nchangement\n\nAnalyse de L111]\ndonnées\n\nOUTILS\n\nProduit : Jira, Confluence, No-\ntion\n\nData : Excel avancé, Power BI,\nGA4\n\nCollaboration : Miro, Figma,\nTeams\n\nCRM / CMS : Salesforce, Word-\nPress\n\nLANGUES\nFrançais Langue maternelle\nAnglais C1 — courant\n\nEspagnol  B1 — intermédiaire\n\nCERTIFICATIONS\n\nProfessional Scrum Master |\n\nScrum.org\n\nNexa Analytics Certification\n\nSAVOIR-ÊTRE\n\nLeadership collaboratif\nSens de la communication\nEsprit d'analyse\nOrientation résultats\n\nCENTRES D'INTÉRÊT\n\n‘ Randonnée itinérante\n# Mentorat associatif\n& Photographie urbaine\n\nPROFIL\n\nCheffe de projet digital avec plus de sept ans d'expérience dans la conception et\nle déploiement de services numériques. Habituée à fédérer des équipes pluridisci-\nplinaires, à traduire les besoins métier en feuilles de route concrètes et à piloter la\nperformance par la donnée. Reconnue pour livrer des projets complexes dans les\ndélais tout en améliorant l'expérience client.\n\nEXPÉRIENCE PROFESSIONNELLE\n\nCheffe de projet digital senior 01/2022 — aujourd'hui\n\nNova Conseil © Par\n\n@ Pilotage d'un portefeuille de projets e-commerce de 1,8 ME, de la définition du\nbesoin au déploiement, avec une équipe de 9 personnes.\n\n© Refonte du parcours de commande ayant augmenté le taux de conversion de\n18% et réduit les abandons sur mobile de 22% en six mois\n\n@ Mise en place d'une gouvernance agile et d'indicateurs partagés, diminuant de\n28% les retards de livraison entre 2022 et 2024\n\nProduct Owner 09/2018 - 12/2021\n\nAtelier Numérique © Boulogne-Billancourt\n\n© Construction et priorisation du backlog de six produits internes, en lien avec 35\nparties prenantes métiers et techniques.\n\n@ Automatisation du traitement des demandes clients, réduisant le délai moyen de\nréponse de 40% et économisant 600 heures par an.\n\n© Animation des ateliers utilisateurs, des revues de sprint et des comités de pilo-\ntage ; suivi des objectifs au moyen de tableaux de bord Power BI.\n\nAssistante cheffe de projet web 03/2017 - 08/2018\nVektor Studio Q Pa\n\n© Coordination de la création de sites et campagnes pour 12 comptes B2B, avec\nsuivi des plannings, budgets, recettes et mises en production\n\n@ Formalisation d'un processus de contrôle qualité ayant réduit de 30% les anoma-\nlies constatées après livraison.\n\nFORMATION\n\nMaster Management de l'innovation numérique 2016 - 2018\n\nUniversité Paris Dauphine-PSL\n\nParis\nLicence Information et communication 2013 - 2016\n\nUniversité Paris 8 V\n\nncennes-Saint:\n\nParcour |\n\nPROJET MARQUANT\n\n15 numériques Sair\n\nProgramme d'accessibilité numérique 2023 - 2024\nDéfinition d’une feuille de route RGAA, audit de 60 parcours et formation de 45 contribu-\nteurs; passage du taux de conformité de 54% à 82%.\n",
+  "entities": [
+    [
+      69,
+      76,
+      "SKILL"
+    ],
+    [
+      232,
+      237,
+      "SKILL"
+    ],
+    [
+      437,
+      464,
+      "DEGREE"
+    ],
+    [
+      520,
+      530,
+      "SKILL"
+    ],
+    [
+      2069,
+      2118,
+      "JOB_TITLE"
+    ],
+    [
+      2407,
+      2462,
+      "DEGREE"
+    ],
+    [
+      2464,
+      2493,
+      "ORGANIZATION"
+    ],
+    [
+      2501,
+      2549,
+      "DEGREE"
+    ],
+    [
+      2673,
+      2684,
+      "DATE"
+    ]
+  ]
+}

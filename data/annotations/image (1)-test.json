@@ -1,0 +1,51 @@
+{
+  "source": "../processed/image (1)-clean.txt",
+  "split": "test",
+  "entities": {
+    "PERSON": [
+      "FRANÇOIS CHARPENTIER"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "+33 6 98 76 54 32"
+    ],
+    "JOB_TITLE": [
+      "Ingénieur Système Réseau",
+      "Ingénieur Système Senior",
+      "Ingénieur Système Junior"
+    ],
+    "ORGANIZATION": [
+      "Orange",
+      "Bouygues Telecom",
+      "SFR",
+      "Université Paris-Saclay",
+      "Université Pierre et Marie Curie",
+      "École Polytechnique",
+      "Cisco",
+      "Google Cloud"
+    ],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [
+      "2019 - 2023",
+      "2015 - 2019",
+      "2013 - 2015",
+      "2011 - 2013",
+      "2008 - 2011"
+    ],
+    "DEGREE": [
+      "Master en Informatique",
+      "Licence en Informatique"
+    ],
+    "SKILL": [
+      "Conception d'infrastructure réseau",
+      "Maintenance et qualité de réseau",
+      "Téléphonie IP",
+      "Patch Management",
+      "Communication technique",
+      "Résolution de problèmes",
+      "Gestion de projets"
+    ]
+  }
+}

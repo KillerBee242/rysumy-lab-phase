@@ -1,0 +1,42 @@
+{
+  "source": "../processed/69088742866395a352e12512_Budapest_MetaImage-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "jeanne.dupont@mail.com",
+      "jean.barteaux@jourrapide.com"
+    ],
+    "PHONE": [
+      "04.95.13.49.95",
+      "03.60.95.52.43"
+    ],
+    "JOB_TITLE": [
+      "Ingénieure passionnée, j'ai façonné ma",
+      "qu'ingénieure informatique, exploré le"
+    ],
+    "ORGANIZATION": [
+      "Google en tant",
+      "Microsoft",
+      "École de Design de",
+      "Google ADOBE ILLUSTRATOR"
+    ],
+    "LOCATION": [
+      "Paris,\nFrance"
+    ],
+    "DATE": [
+      "2018",
+      "2021",
+      "2022"
+    ],
+    "DEGREE": [
+      "Licence Arts Appliqués",
+      "Master Design d'interface et UX"
+    ],
+    "SKILL": [
+      "LEADERSHIP",
+      "COMMUNICATION",
+      "PHOTOSHOP"
+    ]
+  }
+}

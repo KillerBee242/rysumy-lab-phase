@@ -1,0 +1,34 @@
+{
+  "source": "../processed/modele-cv-ats-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Marion Fontaine"
+    ],
+    "EMAIL": [
+      "marionfontaine@email.com"
+    ],
+    "PHONE": [
+      "+336 66666666"
+    ],
+    "JOB_TITLE": [
+      "comptables et ERP.",
+      "Cabinet d'expertise comptable Durand & Associés - Paris, France",
+      "Assistante comptable"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Lyon, France"
+    ],
+    "DATE": [
+      "2018 - 2021",
+      "2016"
+    ],
+    "DEGREE": [
+      "DCG - Diplôme de Comptabilité et Gestion"
+    ],
+    "SKILL": [
+      "Communication"
+    ]
+  }
+}

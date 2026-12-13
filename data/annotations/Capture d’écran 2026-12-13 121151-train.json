@@ -1,0 +1,38 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 121151-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "SYNTHÈSE PROFESSIONNELLE"
+    ],
+    "EMAIL": [
+      "n_prenom@mail.com"
+    ],
+    "PHONE": [
+      "06 55 55 55 55"
+    ],
+    "JOB_TITLE": [
+      "Bénéficiant de 8 années d'expérience en tant que commercial",
+      "Définir un plan d'actions adapté à la stratégie commerciale dans le",
+      "« Élaborer des devis et des propositions commerciales en tenant",
+      "Assurer le suivi administratif, commercial et technique auprès de la",
+      "Assistant Commercial",
+      "Préparer les devis et les propositions commerciales afin de",
+      "Gérer le planning de l'équipe commerciale, en traitant les tâches"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2018",
+      "2015",
+      "2014"
+    ],
+    "DEGREE": [
+      "Licence professionnelle"
+    ],
+    "SKILL": [
+      "GESTION",
+      "MARKETING"
+    ]
+  }
+}

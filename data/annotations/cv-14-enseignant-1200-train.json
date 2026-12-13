@@ -1,0 +1,35 @@
+{
+  "source": "../processed/cv-14-enseignant-1200-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Bruno Lacourt"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Enseignant avec plus de 7 ans d'expérience dans l'enseignement des matières",
+      "Mai 2022 Professeur de Français",
+      "Avril 2019 Professeur d’Histoire-Géographie",
+      "avec les autres enseignants pour favoriser l'apprentissage"
+    ],
+    "ORGANIZATION": [
+      "Université Paris Sorbonne",
+      "Université de Lyon"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2024",
+      "2021",
+      "2009"
+    ],
+    "DEGREE": [
+      "sept. 2018 Master Métiers de l'Enseignement, de l'Éducation",
+      "sept. 2015 Licence de Lettres Modernes",
+      "sept. 2012 Master 2 en science économique et sociale"
+    ],
+    "SKILL": [
+      "gestion"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+INFORMATIONS
+PERSONNELLES
+
+= Nom
+Jean Dupon
+
+Numéro de téléphone Ô 2018-Encours
++33645859565
+
+E-mail
+exemple@cvmaker.fr
+
+Permis de conduire
+B
+
+État civil
+Marié(e)
+
+COMPÉTENCES
+Analyse de données
+Visualisation de données
+
+Analyse statistique
+
+Gestion de bases de données Ô 2016-2018
+Programmation
+
+Requêtes de données
+
+COMPÉTENCES
+TECHNIQUES
+
+Langages de programmation
+SQL, Python (NumPy, Pandas,
+Scikit-learn), R
+
+Visualisation de données
+Tableau, Matplotlib, Seaborn
+
+Analyse statistique
+
+Tests d'hypothèses, Analyse de
+régression, Analyse de séries
+temporelles
+
+Gestion de bases de données
+MySQL, PostgreSQL
+
+Outils
+
+Excel, Google Analytics, Jupyter
+Notebook, Git
+
+LANGUES
+
+Français
+Anglais
+
+l'efficacité opérationnelle.
+
+JEAN DUPONT
+
+Analyste de données orienté résultats avec 8 ans d'expérience dans l'extraction de connaissances
+actionnables à partir d'ensembles de données complexes. Je possède un esprit analytique solide et la
+capacité de penser de manière critique, décomposant les problèmes complexes en composants gérables. Je
+démontre d'excellentes compétences en communication verbale et écrite, transmettant efficacement des
+concepts techniques à des parties prenantes techniques et non techniques. J'ai fait mes preuves dans la
+fourniture de solutions basées sur les données qui stimulent la croissance de l'entreprise et améliorent
+
+EXPÉRIENCE PROFESSIONNELLE
+
+Analyste de Données Senior
+
+DataTech France, Paris
+
+J'ai conduit des analyses de données approfondies pour identifier les
+
+tendances, les modèles et les corrélations pour la prise de décision
+
+stratégique. J'ai développé et maintenu des requêtes SQL complexes pour
+
+extraire, transformer et charger des données provenant de sources
+
+multiples dans des bases de données centralisées. J'ai utilisé Python et R
+
+pour le nettoyage, la manipulation et l'analyse statistique des données.
+
+J'ai créé des tableaux de bord interactifs et des rapports à l'aide de
+
+Tableau, présentant des informations clés aux parties prenantes.
+
++ _Implémentation de modèles prédictifs pour optimiser la gestion des
+stocks, entraînant une réduction de 15% des coûts de stockage
+
++ Développement et automatisation de rapports quotidiens,
+hebdomadaires et mensuels, améborant l'efficacité de 20%
+
+Analyste de Données Junior
+
+InnovData, Lyon
+
+J'ai assisté à la collecte, au nettoyage et à l'analyse des données à l'aide
+
+d'Excel et de SQL. J'ai réalisé des analyses statistiques pour identifier les
+
+tendances et les valeurs aberrantes dans les données de comportement
+
+des clients. J'ai collaboré avec des analystes seniors pour développer des
+
+modèles de prévision de la demande et d'optimisation des stratégies de
+
+tarification. J'ai créé des visualisations et des rapports pour communiquer
+
+des informations aux parties prenantes.
+
++ _ Développement et mise en œuvre d'un processus d'assurance qualité
+des données qui a réduit les erreurs de données de 30% en trois mois
+
++ Direction d'un projet axé sur les données pour optimiser les
+campagnes marketing, résultant en une augmentation de 15% du taux
+de conversion client
+
+Master en Science des Données
+Université Paris-Saclay

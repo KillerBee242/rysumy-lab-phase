@@ -1,0 +1,30 @@
+{
+  "source": "../processed/modele-cv-master-371-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Lucas Martin"
+    ],
+    "EMAIL": [
+      "prénom.nom@gmail.com"
+    ],
+    "PHONE": [
+      "+33666666666"
+    ],
+    "JOB_TITLE": [],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Lyon, France"
+    ],
+    "DATE": [],
+    "DEGREE": [
+      "le Master Métiers du patrimoine et des musées",
+      "LICENCE 3 / HISTOIRE"
+    ],
+    "SKILL": [
+      "gestion",
+      "Communication",
+      "Excel"
+    ]
+  }
+}

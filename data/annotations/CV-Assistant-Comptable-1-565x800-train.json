@@ -1,0 +1,32 @@
+{
+  "source": "../processed/CV-Assistant-Comptable-1-565x800-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "BABACAR NDIAYE"
+    ],
+    "EMAIL": [
+      "bndisye@emploidakar.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Professionnel dévoué avec plus de 5 ans Assistant Comptable | Deloitte",
+      "poste d'Assitant Comptable au sein e Facturation des clients et des fournisseurs",
+      "Assistant Comptable | Laiterie du Berger"
+    ],
+    "ORGANIZATION": [
+      "École Supérieure Polytechnique"
+    ],
+    "LOCATION": [
+      "Dakar, Sénégal"
+    ],
+    "DATE": [
+      "2015-2016",
+      "2013"
+    ],
+    "DEGREE": [],
+    "SKILL": [
+      "Comptabilité"
+    ]
+  }
+}

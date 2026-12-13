@@ -1,0 +1,19 @@
+{
+  "source": "../processed/CV-Pro-Cap-Skiring-2-565x800-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "ABSA NDIAYE"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "RESPONSABLE LOGISTIQUE"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [],
+    "SKILL": []
+  }
+}

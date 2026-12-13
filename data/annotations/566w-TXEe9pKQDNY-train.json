@@ -1,0 +1,31 @@
+{
+  "source": "../processed/566w-TXEe9pKQDNY-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "hello@reallygreatsite.com"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Chargée de communication",
+      "Assistante communication en alternance"
+    ],
+    "ORGANIZATION": [
+      "École Amédé Autran"
+    ],
+    "LOCATION": [],
+    "DATE": [
+      "2021 - 2026",
+      "2019 - 2020",
+      "2017 - 2020"
+    ],
+    "DEGREE": [
+      "Master communication en alternance",
+      "Licence marketing digital"
+    ],
+    "SKILL": [
+      "Gestion"
+    ]
+  }
+}

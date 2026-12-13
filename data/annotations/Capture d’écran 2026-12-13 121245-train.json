@@ -1,0 +1,26 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 121245-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "Sylvie Loiseau"
+    ],
+    "EMAIL": [],
+    "PHONE": [
+      "0623845102"
+    ],
+    "JOB_TITLE": [
+      "J'apprécie l'aspect commercial du métier que je souhaite développer.",
+      "Activité commerciale :",
+      "Chargée des soins et de la gestion de la clientèle d'un institut de beauté."
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2010",
+      "2005"
+    ],
+    "DEGREE": [],
+    "SKILL": []
+  }
+}

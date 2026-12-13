@@ -1,0 +1,33 @@
+{
+  "source": "../processed/modele-cv-parfait-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [],
+    "PHONE": [
+      "00 00 00 00"
+    ],
+    "JOB_TITLE": [
+      "RESPONSABLE PROJETS & STRATÉGIE",
+      "e 2021-Aujourd'hui RESPONSABLE PROJETS | Groupe excellence",
+      "e 2016-2018 CHARGÉE D'ÉTUDES | Cabinet conseil maroc"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "A Paris, France",
+      "Marseille, France"
+    ],
+    "DATE": [
+      "2018-2021",
+      "2010-2011"
+    ],
+    "DEGREE": [
+      "© 2013-2015 MASTER EN MANAGEMENT STRATÉGIQUE | Université Paris Cité - Paris",
+      "Rédlisation d'études de marché et analyses sectorielles.",
+      "e 2011-2013 LICENCE EN SCIENCES ÉCONOMIQUES ET GESTION | Université ParisCré -Paris"
+    ],
+    "SKILL": [
+      "communication"
+    ]
+  }
+}

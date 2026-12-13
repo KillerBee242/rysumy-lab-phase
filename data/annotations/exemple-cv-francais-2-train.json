@@ -1,0 +1,30 @@
+{
+  "source": "../processed/exemple-cv-francais-2-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "jeanne.dubois@email.com"
+    ],
+    "PHONE": [
+      "0612345678"
+    ],
+    "JOB_TITLE": [
+      "Janv. 2024 - En cours Responsable Ressources Humaines",
+      "Mars. 2023 - Janv.2024 Gestionnaire de Paie et Administration du Personnel",
+      "Sept. 2021 - Mars. 2023 Chargé de Recrutement"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [],
+    "DEGREE": [
+      "Master en Management des Ressources Humaines |",
+      "Licence en Psychologie |"
+    ],
+    "SKILL": [
+      "Communication"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source": "../processed/cv-pour-travailler-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "BACCALAURÉAT SCIENCES"
+    ],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "RESPONSABLE PROJETS & STRATÉGIE",
+      "© RESPONSABLE PROJETS, Poris- France, 2021 - Aujourd'hui",
+      "© CHARGÉ D'ÉTUDES, Paris - France, 2016-2018"
+    ],
+    "ORGANIZATION": [
+      "Université Paris Cité",
+      "École de Comptabilité",
+      "Google ADS a"
+    ],
+    "LOCATION": [
+      "Paris, France"
+    ],
+    "DATE": [
+      "2013-2015",
+      "2011-2013",
+      "2018 - 2021"
+    ],
+    "DEGREE": [
+      "MASTER EN MANAGEMENT",
+      "Réalisation d'études de marché et analysessectorielles."
+    ],
+    "SKILL": [
+      "gestion",
+      "Leadership",
+      "communication"
+    ]
+  }
+}

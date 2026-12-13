@@ -1,0 +1,25 @@
+{
+  "source": "../processed/Capture d’écran 2026-12-13 121713-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [
+      "lefebvre@exemple.fr"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Traductrice anglais-français",
+      "TRADUCTRICE AN-FR"
+    ],
+    "ORGANIZATION": [
+      "Université de Montréal",
+      "Université du Québec à Trois-Rivières"
+    ],
+    "LOCATION": [],
+    "DATE": [],
+    "DEGREE": [
+      "Maîtrise (équivalent d'un Master 2): Traduction"
+    ],
+    "SKILL": []
+  }
+}

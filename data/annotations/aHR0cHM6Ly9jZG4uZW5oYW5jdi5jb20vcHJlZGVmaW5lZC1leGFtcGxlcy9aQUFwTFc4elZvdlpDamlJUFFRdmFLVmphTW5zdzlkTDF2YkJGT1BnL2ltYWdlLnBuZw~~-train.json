@@ -1,0 +1,53 @@
+{
+  "source": "../processed/aHR0cHM6Ly9jZG4uZW5oYW5jdi5jb20vcHJlZGVmaW5lZC1leGFtcGxlcy9aQUFwTFc4elZvdlpDamlJUFFRdmFLVmphTW5zdzlkTDF2YkJGT1BnL2ltYWdlLnBuZw~~-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [],
+    "EMAIL": [],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "Directeur Général passionné avec plus",
+      "Directeur Général | Biologie Médicale | Gestion de",
+      "Directeur de Laboratoire 2017 - 2023",
+      "Responsable de la gestion complète du laboratoire",
+      "_ Responsable de la gestion du budget annuel de 3M €, en réduisant les coûts de",
+      "Directeur Adjoint de Laboratoire 2013 - 2017",
+      "_ Encadrement de 50 employés, incluant scientifiques, techniciens et personnel",
+      "Pharmacien Biologiste 2009 - 2013",
+      "Responsable de la réalisation des analyses médicales."
+    ],
+    "ORGANIZATION": [
+      "laboratoire de grande",
+      "Microsoft Office",
+      "laboratoire et personnel administratif",
+      "laboratoire grâce à l'amélioration de la",
+      "laboratoire par l'optimisation des processus",
+      "Université de Paris"
+    ],
+    "LOCATION": [
+      "BioMérieux Lyon, France",
+      "Eurofins Scientific Paris, France",
+      "Laboratoire Cerba Cergy, France",
+      "Université de Toulouse Toulouse, France"
+    ],
+    "DATE": [
+      "2016",
+      "2006 - 2009",
+      "2015",
+      "2018"
+    ],
+    "DEGREE": [
+      ". Mise en œuvre de nouvelles méthodes de test, augmentant l'efficacité du",
+      "DES de Biologie Médicale",
+      "Doctorat en Pharmacie 2000 - 2006",
+      "Certification obtenue auprès de l'ESSEC"
+    ],
+    "SKILL": [
+      "Management",
+      "Leadership",
+      "SAP",
+      "réseau",
+      "Finance"
+    ]
+  }
+}

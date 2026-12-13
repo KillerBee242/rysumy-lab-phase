@@ -1,0 +1,40 @@
+{
+  "text": "Profil\n\n10 ans d'expérience dans le développement de projets web, en particulier la\nconception de sites internet et d'applications. Autonome sur mon poste tout\nen appréciant le travail en équipe avec des collaborateurs sur site ou distants,\nje cherche à relever de nouveaux défis.\n\nExpérience professionnelle\n\noct. 2016 - ce jour Développeur Web\nProdiMarché, La Ciotat\n\n«+ Participation au développement et au\n\nCurriculum vitae déploiement des applications internes (ERP)\net clients\nInformations personnel «+ Soutien sur la partie Frontend à l'équipe en\n: place\n\n+ Documentation et test du code\n«+ Réalisation de développements en mode «\nrvautrin@example.com agile », dans un environnement DevOps\n\nRémi Vautrin\n\n0223845102 sept. 2012 - sept. 2016 Développeur Web\n\nAC Market, Toulouse\n\n4 allée des noyers\n\n13028 La Ciotat + Gestion de la migration du site de l'entreprise\n\n+ Maintenance du site\n\n«+ Pilotage du développement des évolutions du\nsite (du recueil de besoin à la mise en\nproduction)\n\n+ Proposition d'améliorations (fonctionnalité,\nergonomie, etc.) en lien avec les métiers\n\nCompétences\n\nSQL\n\nJavascript, Python, PHP sept. 2010 - sept. 2012 Développeur Web\nNeb & Co, Toulouse\n\n+ Analyse des besoins exprimés sur cahier des\ncharges\n\n« Écriture de programmes\n\n« Exécution de tests avant la mise en\n\nQualités production\n. + Intégration de la sauvegarde des fichiers de\nM Dynamique l'application dans l'exploitation\n\n+ Rédaction des procédures destinées aux\nutilisateurs de l'application\n+ Dispense de formation aux utilisateurs\n\nB Curieux\n\nB Sens du contact\n\nCentres d'intérêt Formation\n\n2010 DUT Informatique\nIUT Paul Sabatier, Toulouse\n\nM Cinéma\n\nM Voile\n",
+  "entities": [
+    [
+      310,
+      345,
+      "JOB_TITLE"
+    ],
+    [
+      638,
+      658,
+      "EMAIL"
+    ],
+    [
+      712,
+      762,
+      "JOB_TITLE"
+    ],
+    [
+      823,
+      830,
+      "SKILL"
+    ],
+    [
+      1098,
+      1101,
+      "SKILL"
+    ],
+    [
+      1103,
+      1166,
+      "JOB_TITLE"
+    ],
+    [
+      1604,
+      1616,
+      "SKILL"
+    ]
+  ]
+}

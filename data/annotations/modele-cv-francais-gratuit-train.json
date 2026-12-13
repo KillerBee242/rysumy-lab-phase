@@ -1,0 +1,33 @@
+{
+  "source": "../processed/modele-cv-francais-gratuit-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "El COMPETENCES"
+    ],
+    "EMAIL": [
+      "Maurelle.berie@mail.fr"
+    ],
+    "PHONE": [],
+    "JOB_TITLE": [
+      "COMPTABLE GENERALE - GESTION ADMINISTRATIVE ET",
+      "Comptable avec plus de 5 ans d'expérience en comptabilité générale,",
+      "Comptable Générale",
+      "Assistante Comptable",
+      "e Enregistré et contrôlé l'ensemble des pièces comptables (achats,"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [
+      "Lyon, France"
+    ],
+    "DATE": [],
+    "DEGREE": [
+      "Licence Pro en Gestion Administrative et Comptable"
+    ],
+    "SKILL": [
+      "Cloud",
+      "Excel",
+      "SAP"
+    ]
+  }
+}

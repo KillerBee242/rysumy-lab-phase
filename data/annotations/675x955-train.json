@@ -1,0 +1,34 @@
+{
+  "source": "../processed/675x955-clean.txt",
+  "split": "train",
+  "entities": {
+    "PERSON": [
+      "DURANT ANNE"
+    ],
+    "EMAIL": [
+      "exempledecv@cvmaker.com"
+    ],
+    "PHONE": [
+      "+33631245722"
+    ],
+    "JOB_TITLE": [
+      "Assistante chef de service sept. 2015 - juil. 2020",
+      "Assistante d’un service composé de 100 ingénieurs d'études :",
+      "_ Al'écoute des besoins des ingénieurs pour faciliter leurs tâches quotidiennes.",
+      "Assistante secrétaire sept. 2010 - juil. 2012",
+      "ingénieurs concepteurs :",
+      "BTS Assistant de manager sept. 2008 - juil. 2010"
+    ],
+    "ORGANIZATION": [],
+    "LOCATION": [],
+    "DATE": [
+      "2019",
+      "2017"
+    ],
+    "DEGREE": [],
+    "SKILL": [
+      "Gestion",
+      "Management"
+    ]
+  }
+}
