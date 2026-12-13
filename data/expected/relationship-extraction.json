@@ -1,0 +1,47 @@
+{
+  "description": "Exemples synthétiques minimaux avec entités et relations attendues.",
+  "examples": [
+    {
+      "id": "experience-datatech",
+      "text": "Analyste de données chez DataTech France.",
+      "entities": [
+        {"text": "Analyste de données", "label": "JOB_TITLE"},
+        {"text": "DataTech France", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "Analyste de données", "predicate": "WORKED_AT", "object": "DataTech France"}
+      ]
+    },
+    {
+      "id": "experience-inovdata",
+      "text": "Analyste de données chez InnovData.",
+      "entities": [
+        {"text": "Analyste de données", "label": "JOB_TITLE"},
+        {"text": "InnovData", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "Analyste de données", "predicate": "WORKED_AT", "object": "InnovData"}
+      ]
+    },
+    {
+      "id": "formation-paris-saclay",
+      "text": "Master en Science des Données à l'Université Paris-Saclay.",
+      "entities": [
+        {"text": "Master en Science des Données", "label": "DEGREE"},
+        {"text": "Université Paris-Saclay", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "Master en Science des Données", "predicate": "STUDIED_AT", "object": "Université Paris-Saclay"}
+      ]
+    },
+    {
+      "id": "cooccurrence-sans-relation",
+      "text": "Analyste de données et DataTech France.",
+      "entities": [
+        {"text": "Analyste de données", "label": "JOB_TITLE"},
+        {"text": "DataTech France", "label": "ORGANIZATION"}
+      ],
+      "relations": []
+    }
+  ]
+}

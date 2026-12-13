@@ -1,0 +1,41 @@
+{
+  "description": "Trois relations annotées dans des extraits de CV fournis.",
+  "examples": [
+    {
+      "id": "engineer-google",
+      "source": "69088742866395a352e12512_Budapest_MetaImage-clean.txt",
+      "text": "Ingénieure passionnée, j'ai façonné ma carrière chez Google en tant qu'ingénieure informatique",
+      "entities": [
+        {"text": "ingénieure informatique", "label": "JOB_TITLE"},
+        {"text": "Google", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "ingénieure informatique", "predicate": "WORKED_AT", "object": "Google"}
+      ]
+    },
+    {
+      "id": "licence-paris-1",
+      "source": "modele-cv-rome-blanc-clean.txt",
+      "text": "Étudiante en Licence d'Économie et Gestion à l'Université Paris 1 Panthéon-Sorbonne, motivée et dynamique, recherchant un emploi",
+      "entities": [
+        {"text": "Licence d'Économie et Gestion", "label": "DEGREE"},
+        {"text": "Université Paris 1 Panthéon-Sorbonne", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "Licence d'Économie et Gestion", "predicate": "STUDIED_AT", "object": "Université Paris 1 Panthéon-Sorbonne"}
+      ]
+    },
+    {
+      "id": "dut-aix-marseille",
+      "source": "Capture d'écran 2026-12-13 120520-clean.txt",
+      "text": "Actuellement étudiante en troisième année de DUT Gestion des Entreprises et des Administrations à l'Université d'Aix-Marseille, je suis à la recherche d'un stage de fin d'études après plusieurs expériences",
+      "entities": [
+        {"text": "DUT Gestion des Entreprises et des Administrations", "label": "DEGREE"},
+        {"text": "Université d'Aix-Marseille", "label": "ORGANIZATION"}
+      ],
+      "relations": [
+        {"subject": "DUT Gestion des Entreprises et des Administrations", "predicate": "STUDIED_AT", "object": "Université d'Aix-Marseille"}
+      ]
+    }
+  ]
+}
